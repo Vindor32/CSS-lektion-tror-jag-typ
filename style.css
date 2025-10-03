@@ -1,0 +1,17 @@
+
+
+body{
+    font-size: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+p{
+    color: purple;
+    background-color: yellow;
+}
+h2{
+    border: 4px dotted rgb(195, 192, 255);
+}
+a{
+    color: brown;
+    text-decoration: none;
+}
